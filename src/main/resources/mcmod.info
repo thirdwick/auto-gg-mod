@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "description": "Automatically sends a configurable good-game message when a game-end title appears.",
+    "version": "${version}",
+    "mcversion": "${mcVersionStr}",
+    "authorList": [
+      "Tarot"
+    ],
+    "dependencies": []
+  }
+]
